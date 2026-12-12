@@ -1,0 +1,23 @@
+[project]
+name = "dataframe"
+version = "0.1.0"
+description = "Dataframe implementation, pipelines, and optimizations"
+requires-python = ">=3.11"
+dependencies = [
+    "polars",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dataframe"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
